@@ -1,0 +1,4 @@
+﻿.env
+config/gcp-key.json
+jars/
+*.parquet
